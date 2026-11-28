@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#5b2440">
+<meta name="description" content="ليان سويت Layan Sweet — حلويات مستوردة وشوكولاتة وسناكات ومجمدات ومستلزمات صناعة الحلويات في الرياض.">
+<title>ليان سويت | Layan Sweet</title>
+<style>
+:root{--berry:#5b2440;--berry2:#813b5c;--pink:#f6e8ed;--cream:#fffaf5;--gold:#d8ad65;--ink:#30232a;--muted:#786b72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fffdfaf2;border-bottom:1px solid #f0e4e8;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;color:var(--berry);font-size:20px}
+.logo{width:44px;height:44px;border-radius:15px;background:var(--berry);color:white;display:grid;place-items:center;font-size:23px}
+.links{display:flex;gap:24px;font-size:14px;color:#65545d}.links a:hover{color:var(--berry2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:12px;background:var(--gold);color:#38251d;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}
+.btn.dark{background:var(--berry);color:white}.btn.light{background:transparent;border:1px solid #ffffff80;color:#fff}
+.hero{color:white;background:radial-gradient(circle at 15% 15%,#a65b7a 0,transparent 32%),linear-gradient(120deg,#42172e,#783552);padding:82px 0 76px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.eyebrow{color:#f1d7ad;font-weight:800;font-size:14px}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.2;margin:13px 0 18px}.hero p{font-size:17px;color:#f4e8ed;max-width:590px;margin:0 0 27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.visual{height:300px;border:1px solid #ffffff40;border-radius:30px;background:linear-gradient(145deg,#ffffff24,#ffffff08);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 25px 70px #220b1840}
+.visual .emoji{font-size:82px}.visual strong{font-size:25px;margin-top:12px}.visual span{color:#f0dfe6;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-26px;position:relative}.stat{background:#fff;border:1px solid #f1e6e9;border-radius:16px;padding:17px;text-align:center;box-shadow:0 10px 25px #4b20300d}.stat b{display:block;color:var(--berry);font-size:21px}.stat span{font-size:13px;color:var(--muted)}
+section{padding:74px 0}.heading{text-align:center;max-width:680px;margin:0 auto 34px}.heading small{color:#a57942;font-weight:900}.heading h2{font-size:32px;color:var(--berry);margin:7px 0}.heading p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid #f0e6e8;border-radius:20px;padding:24px;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #4b203012}
+.icon{width:55px;height:55px;border-radius:16px;background:var(--pink);display:grid;place-items:center;font-size:28px}.card h3{color:var(--berry);font-size:18px;margin:15px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}.about-art{background:linear-gradient(145deg,#f4dce5,#fff1df);border-radius:25px;min-height:290px;display:grid;place-items:center;text-align:center;font-size:75px}.about-copy h2{font-size:32px;color:var(--berry);line-height:1.35}.about-copy p{color:var(--muted)}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.tag{background:var(--pink);color:var(--berry);border-radius:30px;padding:7px 13px;font-size:13px;font-weight:700}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fff;border:1px solid #f0e6e8;border-radius:18px;padding:24px}.feature b{color:var(--berry);display:block;margin-bottom:7px}.feature p{color:var(--muted);font-size:14px;margin:0}
+.contact{background:#f8edf1}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.box{background:white;border:1px solid #f0e2e7;border-radius:20px;padding:27px}.box h3{color:var(--berry);margin-top:0}.line{padding:11px 0;border-bottom:1px solid #f2eaed;color:#66565e}.line:last-child{border:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+footer{background:#351426;color:#f3e7ec;text-align:center;padding:26px 0;font-size:13px}
+@media(max-width:820px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{height:220px}.cards{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:480px){.cards,.stats{grid-template-columns:1fr}.stats{margin-top:15px}.nav{height:66px}.brand{font-size:16px}.nav>.btn{font-size:13px;padding:10px 13px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="logo">ل</span><span>ليان سويت | Layan Sweet</span></a>
+<nav class="links"><a href="#products">الأقسام</a><a href="#about">عن المتجر</a><a href="#services">الخدمات</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn dark" href="tel:0539600292">اتصل بنا</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="container hero-grid">
+<div><div class="eyebrow">عالم من النكهات والاختيارات اللذيذة</div>
+<h1>حلويات تحبّونها<br>وأسعار تفرّحكم</h1>
+<p>اكتشفوا تشكيلة من الحلويات المستوردة والشوكولاتة والسناكات، بالإضافة إلى المجمدات ومستلزمات صناعة الحلويات — في ليان سويت بالعزيزية، الرياض.</p>
+<div class="actions"><a class="btn" href="#products">اكتشف الأقسام</a><a class="btn light" href="tel:0539600292">تواصل معنا</a></div></div>
+<div class="visual"><div class="emoji">🍬 🍫 🍭</div><strong>Layan Sweet</strong><span>حلويات • شوكولاتة • سناكات • مجمدات</span></div>
+</div></section>
+<div class="container stats">
+<div class="stat"><b>4.5 / 5</b><span>تقييم Google المذكور</span></div>
+<div class="stat"><b>98</b><span>تقييماً من العملاء</span></div>
+<div class="stat"><b>العزيزية</b><span>الرياض</span></div>
+</div>
+<section id="products"><div class="container">
+<div class="heading"><small>تشكيلة ليان سويت</small><h2>أقسام المتجر</h2><p>خيارات متنوعة لعشاق الحلويات ومحبي إعدادها في المنزل.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🍫</div><h3>الشوكولاتة</h3><p>تشكيلة من الشوكولاتة والحلويات المستوردة.</p></article>
+<article class="card"><div class="icon">🍬</div><h3>الحلويات المستوردة</h3><p>نكهات وأصناف متنوعة ومنتجات رائجة وجديدة.</p></article>
+<article class="card"><div class="icon">🍿</div><h3>السناكات وحلويات الأطفال</h3><p>سناكات وحلويات متنوعة تناسب مختلف الأذواق.</p></article>
+<article class="card"><div class="icon">🎁</div><h3>التوزيعات</h3><p>حلويات وخيارات مناسبة للتوزيعات والمناسبات.</p></article>
+<article class="card"><div class="icon">🥟</div><h3>المجمدات والمفرزات</h3><p>أصناف مثل السمبوسة والكبة والكنافة المبرومة.</p></article>
+<article class="card"><div class="icon">🧁</div><h3>مستلزمات صناعة الحلويات</h3><p>مستلزمات وأدوات تساعدكم في تحضير الحلويات.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="container about-grid">
+<div class="about-art">🍩 🍓 🍫<br><span style="font-size:20px;color:#5b2440;font-weight:900">Layan Sweet</span></div>
+<div class="about-copy"><small style="color:#a57942;font-weight:900">عن المتجر</small><h2>مرحباً بكم في ليان سويت</h2>
+<p>ليان سويت متجر في حي العزيزية بالرياض متخصص في بيع الحلويات المستوردة بأسعار مخفضة، إلى جانب المجمدات ومستلزمات صناعة الحلويات.</p>
+<p>يهتم المتجر بتوفير المنتجات الرائجة والجديدة، مع تشكيلة متنوعة تلبي احتياجات محبي الحلويات والتجهيز المنزلي.</p>
+<div class="tags"><span class="tag">أسعار مناسبة</span><span class="tag">منتجات متنوعة</span><span class="tag">أصناف جديدة</span></div></div>
+</div></section>
+<section id="services"><div class="container">
+<div class="heading"><small>خدمات المتجر</small><h2>تسوق بالطريقة المناسبة لك</h2><p>تواصل مع المتجر للتأكد من توفر المنتجات وتفاصيل الخدمة.</p></div>
+<div class="features">
+<div class="feature"><b>🚚 التوصيل</b><p>تتوفر خدمة التوصيل، ويمكن الاستفسار عن نطاق التغطية والرسوم.</p></div>
+<div class="feature"><b>💳 خيارات الدفع</b><p>يدعم المتجر الدفع بالبطاقات والمدفوعات الذكية بحسب المعلومات المتاحة.</p></div>
+<div class="feature"><b>♿ سهولة الوصول</b><p>تتوفر مواقف ومدخل مهيأ للكراسي المتحركة وفق المعلومات المذكورة.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="container">
+<div class="heading"><small>ننتظركم في ليان سويت</small><h2>تواصلوا معنا</h2><p>للاستفسار عن المنتجات أو التوصيل أو أوقات العمل.</p></div>
+<div class="contact-grid">
+<div class="box"><h3>معلومات المتجر</h3>
+<div class="line">📍 العنوان: JQ35+9Q9، العزيزية، الرياض 14511</div>
+<div class="line">📞 الهاتف: 053 960 0292</div>
+<div class="line">🕒 ساعات العمل: مغلق حالياً — يفتح عند الساعة 12 ظهراً بحسب المعلومات المرسلة. يُفضّل التأكد قبل الزيارة.</div>
+<div class="contact-actions"><a class="btn dark" href="tel:0539600292">اتصال مباشر</a><a class="btn" href="https://wa.me/966539600292" target="_blank" rel="noopener">واتساب</a></div>
+</div>
+<div class="box"><h3>موقعنا على الخريطة</h3><p style="color:#786b72">حي العزيزية — الرياض</p><p style="color:#786b72;font-size:14px">افتح الموقع والاتجاهات للوصول إلى المتجر.</p>
+<a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=JQ35%2B9Q9%20العزيزية%20الرياض" target="_blank" rel="noopener">افتح خرائط Google ↗</a>
+</div></div></div></section>
+</main>
+<footer>© <span id="year"></span> <strong>ليان سويت | Layan Sweet</strong> — جميع الحقوق محفوظة</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
